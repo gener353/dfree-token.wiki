@@ -1,4 +1,4 @@
-![Logo-DFree](https://image.ibb.co/jSafkL/1542522266-picsayref.png)
+![Logo-DFree](https://i.ibb.co/LxPFGYg/dfree-logo.png)
 # Welcome to the DFree Token Wiki.
 # Find Anything related about this Project.
 
